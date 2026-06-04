@@ -1,0 +1,17 @@
+import axios from "axios";
+
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+export const API = `${BACKEND_URL}/api`;
+
+const api = axios.create({
+  baseURL: API,
+  withCredentials: true,
+});
+
+api.interceptors.request.use((cfg) => {
+  const tok = localStorage.getItem("eq_token");
+  if (tok) cfg.headers.Authorization = `Bearer ${tok}`;
+  return cfg;
+});
+
+export default api;
