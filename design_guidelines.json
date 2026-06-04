@@ -1,0 +1,95 @@
+{
+  "theme": "Dark Mode Primary (with Light Mode Support)",
+  "archetype": "Archetype 4 (Swiss & High-Contrast) + Archetype 5 (Luxury)",
+  "core_vibe": "Premium, authoritative, crystal-clear, cinematic data. Inspired by Mercury and Linear.",
+  "colors": {
+    "dark": {
+      "background": "#0A0A0A",
+      "surface": "#141414",
+      "surface_hover": "#1A1A1A",
+      "border": "rgba(255, 255, 255, 0.1)",
+      "text_primary": "#FFFFFF",
+      "text_secondary": "rgba(255, 255, 255, 0.6)",
+      "primary": "#FFFFFF",
+      "primary_foreground": "#000000",
+      "ai_glow": "rgba(255, 255, 255, 0.05)"
+    },
+    "light": {
+      "background": "#F8F9FA",
+      "surface": "#FFFFFF",
+      "surface_hover": "#F1F3F5",
+      "border": "rgba(0, 0, 0, 0.08)",
+      "text_primary": "#000000",
+      "text_secondary": "rgba(0, 0, 0, 0.6)",
+      "primary": "#000000",
+      "primary_foreground": "#FFFFFF",
+      "ai_glow": "rgba(0, 0, 0, 0.03)"
+    },
+    "semantic": {
+      "success": "#34C759",
+      "warning_70": "#FFCC00",
+      "warning_90": "#FF9500",
+      "danger_100": "#FF3B30",
+      "investment_blue": "#0A84FF",
+      "expense_chart_colors": ["#FFFFFF", "#A3A3A3", "#525252", "#262626"]
+    }
+  },
+  "typography": {
+    "headings": "Outfit, sans-serif",
+    "body": "IBM Plex Sans, sans-serif",
+    "data_numbers": "JetBrains Mono, monospace",
+    "rules": [
+      "Headlines use tight letter spacing (tracking-tight).",
+      "Overlines/Labels must be uppercase, tiny, wide spacing (tracking-[0.2em]).",
+      "Financial figures must use tabular nums (monospace) for vertical alignment.",
+      "Do not use generic fonts like Inter for headings."
+    ]
+  },
+  "layout_spacing": {
+    "dashboard_grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "cards": "p-6 rounded-xl",
+    "surface_strategy": "Neumorphic/Glass hybrid: Flat backgrounds with 1px delicate inner stroke (border-white/10). No muddy shadows. Use glassmorphism (backdrop-blur-xl) on floating elements like navigation and modals."
+  },
+  "motion": {
+    "hover": "Slight lift (-translate-y-1) and border color brightness increase.",
+    "charts": "Framer motion progressive draw for line/area charts.",
+    "page_transition": "Fade in with subtle 10px Y-axis lift on load."
+  },
+  "components": {
+    "navigation": "Fixed sidebar navigation with active states indicated by crisp text-primary color and a subtle vertical line indicator.",
+    "cards": "Shadcn cards stripped of default box-shadows, replaced with strict 1px borders.",
+    "buttons": "Sharp, minimal. Primary buttons are solid inverted (White in dark mode, Black in light mode).",
+    "charts": "Recharts with customized tooltips (dark frosted glass) and no grid lines for a cleaner look. Use Area charts for balance history.",
+    "budget_progress": "Shadcn Progress component heavily customized. Map semantic colors based on % full (warning_70, warning_90, danger_100).",
+    "data_testid_rule": "ALL interactive elements (buttons, inputs, links, tabs, transaction rows, profile menus) MUST have data-testid attributes formatted in kebab-case based on their role."
+  },
+  "media": {
+    "images": [
+      {
+        "category": "user_avatar_1",
+        "url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGF2YXRhcnxlbnwwfHx8fDE3ODA1ODY2NDR8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Professional male avatar for user profile"
+      },
+      {
+        "category": "user_avatar_2",
+        "url": "https://images.unsplash.com/photo-1607746882042-944635dfe10e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGF2YXRhcnxlbnwwfHx8fDE3ODA1ODY2NDR8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Professional female avatar for shared accounts or contacts"
+      },
+      {
+        "category": "abstract_texture_dark",
+        "url": "https://images.unsplash.com/photo-1637946175559-22c4fe13fc54?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMG1pbmltYWxpc3QlMjB0ZXh0dXJlJTIwZGFya3xlbnwwfHx8fDE3ODA1ODY2NDR8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Premium dark texture for auth screens, AI insight card backgrounds, or banner sections"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Strictly adhere to the dark/light mode high-contrast palette provided.",
+    "Use Phosphor Icons (@phosphor-icons/react) for a clean, premium technical look matching the typography.",
+    "Implement the 'Tracing Beam' or subtle border glow on the AI Insights cards to signal intelligence without heavy styling.",
+    "Never use generic SaaS blue or default purple. Maintain the neutral monochromatic look with semantic color accents only where functional.",
+    "Ensure all financial figures are aligned using tabular-nums class.",
+    "Include data-testid on every clickable or state-holding element as mandated.",
+    "For the budget warning levels, dynamically calculate percentages and apply the warning_70, warning_90, and danger_100 colors to the progress bars.",
+    "Use pure HTML/Tailwind for structural layout (grids, sidebar) and Shadcn UI strictly for interactive logic (dropdowns, dialogs, charts) heavily customized to match the premium flat aesthetic."
+  ]
+}
